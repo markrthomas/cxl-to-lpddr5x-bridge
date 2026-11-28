@@ -8,7 +8,7 @@ pathfound on `IP-axi-to-2apbs`.
 
 | Step | Command | Artifact | Status |
 |------|---------|----------|--------|
-| **PPA proxy** | `make ppa` (`syn/ppa/ppa.sh`) | `syn/ppa/reports/cxl_lpddr5x_bridge.ppa.rpt` | **PASS** — generic cells ≈ 5204, flip-flops ≈ 1558, logic depth (`ltp`) ≈ 137. |
+| **PPA proxy** | `make ppa` (`syn/ppa/ppa.sh`) | `syn/ppa/reports/cxl_lpddr5x_bridge.ppa.rpt` | **PASS** — generic cells ≈ 5237, flip-flops ≈ 1558, combinational logic depth (`ltp -noff`) ≈ 26 (CI 2026-11-28). |
 | **Zero-delay GLS** | `make gls` (`syn/gls/gls.sh`) | `syn/gls/reports/cxl_lpddr5x_bridge.gls.rpt` | **PASS** — the directed self-checking TB (+ checker) passes against the generic-gate netlist; in CI. The earlier failure was a TB sampling race (finding below). |
 
 ## T6-GLS finding (corrected 2026-11-27) — it was a TB sampling race, not X-pessimism
