@@ -1,0 +1,20 @@
+{
+  "title": "CXL to LPDDR5X Bridge",
+  "rtl": {
+    "dir": "src",
+    "top": "cxl_lpddr5x_bridge"
+  },
+  "auto": {
+    "design": true,
+    "formal": true,
+    "junit": true,
+    "lcov": true,
+    "resource": true,
+    "swarm": true
+  },
+  "tests": [],
+  "extract": [],
+  "json": [],
+  "estimates": [],
+  "gaps": []
+}
