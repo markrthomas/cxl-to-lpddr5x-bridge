@@ -64,3 +64,4 @@ NOTES
 /verification/random/results.xml
 /metrics/_capture/
 /.railway-import/
+/metrics/__pycache__/
